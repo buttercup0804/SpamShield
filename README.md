@@ -133,6 +133,9 @@ You can host SpamShield AI for free on **[Streamlit Community Cloud](https://sha
 3. Click **New app**, choose this repository, set the main file path to `app.py`, and click **Deploy**.
 
 ---
+## 🌐 Live Demo
+
+🚀 [Open SpamShield AI Dashboard](https://spamshield-gvrgzf8zgrscqd8ntgajhr.streamlit.app/)
 
 ## 🧠 Beginner Guide: Key Concepts
 
