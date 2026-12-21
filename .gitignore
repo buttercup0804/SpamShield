@@ -1,0 +1,27 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary downloaded archives
+data/*.zip
+data/raw/
+
+# Streamlit local secrets/config
+.streamlit/secrets.toml
+
+# Logs
+*.log
