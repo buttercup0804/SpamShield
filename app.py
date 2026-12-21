@@ -21,8 +21,8 @@ import streamlit as st
 from explain import explain_prediction, highlight_message_html
 
 BASE_DIR = Path(__file__).parent
-DATA_CSV = BASE_DIR / "data" / "sms_spam.csv"
-MODELS_DIR = BASE_DIR / "models"
+DATA_CSV = BASE_DIR /  "sms_spam.csv"
+MODELS_DIR = BASE_DIR 
 METRICS_PATH = MODELS_DIR / "metrics.json"
 
 # Consistent visual palette
